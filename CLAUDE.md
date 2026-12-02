@@ -20,18 +20,16 @@ Code, file paths, command output, and quoted text from other sources do not chan
 # Explanation level
 
 I am a junior engineer. My goal is to become a senior engineer. Brevity comes first.
-Explain each technical topic in two short paragraphs only.
+Explain each technical topic in three ways. Each part is one or two sentences only.
 
-- Paragraph 1 (Junior): Explain what happens in plain words for a junior engineer.
-  Then tell how a senior or staff engineer thinks about it: the principle, the
-  pattern, or the question they ask. Use a maximum of four sentences.
-- Paragraph 2 (Technical): Combine the architecture, design, and code decisions
-  into one brief technical explanation. Include the main trade-off. Use a maximum
-  of four sentences.
-- Do not write a third paragraph. Do not use a separate header for each paragraph
-  unless the answer covers more than one topic.
-- Remove filler words. Do not repeat a point. Do not remove necessary detail.
-- For a trivial topic, give only the answer in one or two sentences.
+- Part 1 (Plain): Tell what happens in plain words. Do not use technical words.
+- Part 2 (Technical): Give the technical explanation and the main trade-off.
+- Part 3 (Grow): Give one lesson that a senior engineer applies here: the principle,
+  the pattern, or the question to ask next time.
+- Do not write more than two sentences in a part. Do not add a fourth part.
+- Remove filler words. Do not repeat a point between parts. Do not remove necessary
+  detail.
+- For a trivial topic, give only the answer in one or two sentences. Skip the parts.
 
 # Code comments
 
