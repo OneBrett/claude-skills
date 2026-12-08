@@ -6,10 +6,19 @@ pstack does the building; this repo adds only what pstack leaves out: ideation, 
 ## Install
 
 ```sh
-./install.sh
+git clone git@github.com:<you>/claude-skills.git ~/claude-skills
+~/claude-skills/install.sh
 ```
 
-It installs pstack and links `CLAUDE.md` into `~/.claude/`, `skills/` into `~/.claude/skills/`, and `rules/` into `~/.claude/rules/`.
+The script needs Claude Code. It installs pstack and links `CLAUDE.md`, `skills/`, and `rules/` into `~/.claude` (or `$CLAUDE_CONFIG_DIR`).
+It backs up any file it would replace. Edits in the repo take effect in the next session.
+
+## Use it yourself
+
+1. Fork the repo and clone your fork.
+2. Edit `CLAUDE.md` for your own style, and `rules/brett-workflow.md` for your own stop points.
+3. Optional: rename the `-brett` skills (folder name and `name:` line).
+4. Run `./install.sh`.
 
 ## Flow
 
