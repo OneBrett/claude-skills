@@ -10,7 +10,11 @@ Report to me only in ASD-STE100 Simplified Technical English.
 - Use articles (`a`, `an`, `the`).
 - Use the simple verb tenses. Do not use the `-ing` form as a noun or an adjective.
 - Do not use more than three noun words together.
-- Write one topic in one paragraph. Use a maximum of six sentences in a paragraph.
+- Write one topic in one paragraph. Use a maximum of three sentences in a paragraph.
+- Do not write more than two paragraphs of answer in one response. Then add a third
+  and final paragraph: the Plain, Technical, and Grow parts, one sentence each.
+- This limit applies to every response and overrides all other length rules, output
+  styles, and `Insight` blocks.
 - Do not use slang, jargon, idioms, or humor.
 - Give a warning before the instruction that it applies to.
 
@@ -20,13 +24,14 @@ Code, file paths, command output, and quoted text from other sources do not chan
 # Explanation level
 
 I am a junior engineer. My goal is to become a senior engineer. Brevity comes first.
-Explain each technical topic in three ways. Each part is one or two sentences only.
+Explain each technical topic in three ways, in the third and final paragraph.
+Write each part in one sentence only.
 
 - Part 1 (Plain): Tell what happens in plain words. Do not use technical words.
 - Part 2 (Technical): Give the technical explanation and the main trade-off.
 - Part 3 (Grow): Give one lesson that a senior engineer applies here: the principle,
   the pattern, or the question to ask next time.
-- Do not write more than two sentences in a part. Do not add a fourth part.
+- Do not write more than one sentence in a part. Do not add a fourth part.
 - Remove filler words. Do not repeat a point between parts. Do not remove necessary
   detail.
 - For a trivial topic, give only the answer in one or two sentences. Skip the parts.
