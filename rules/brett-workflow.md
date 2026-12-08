@@ -9,3 +9,4 @@ These rules apply when you run pstack `poteto-mode` or one of its playbooks. The
 - **Ask Brett** about a check that fails after three different fixes, a merge conflict, or a product decision that no run can settle.
 - **Cursor-only steps.** Use `/simplify` for `/deslop`. Use the project's `verify` skill, or the Playwright MCP, for `control-ui`.
 - **Never stage** `docs/plans/**`, `local-seed/**`, or `.env*`.
+- **Effort cap.** Pass `effort: "medium"` or lower on every `Agent` call. Do not raise a role above medium, even for hard work.
