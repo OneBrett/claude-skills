@@ -9,7 +9,7 @@ pstack does the building; this repo adds only what pstack leaves out: ideation, 
 ./install.sh
 ```
 
-It installs pstack and links `skills/` into `~/.claude/skills/` and `rules/` into `~/.claude/rules/`.
+It installs pstack and links `CLAUDE.md` into `~/.claude/`, `skills/` into `~/.claude/skills/`, and `rules/` into `~/.claude/rules/`.
 
 ## Flow
 
@@ -20,6 +20,7 @@ It installs pstack and links `skills/` into `~/.claude/skills/` and `rules/` int
 
 ## Contents
 
+- `CLAUDE.md`: global Claude Code instructions (STE prose, explanation level, comments, commits).
 - `skills/idea-brett`, `skills/split-brett`: the two skills pstack does not have.
 - `skills/status-check-brett`: a short status report on the current branch and PR.
 - `rules/brett-workflow.md`: overrides for poteto-mode (never merge, UI gate, when to ask).
