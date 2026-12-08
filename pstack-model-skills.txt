@@ -1,0 +1,14 @@
+# pstack skills that agents may invoke. install.sh wraps each as ~/.claude/skills/pstack-<name>.
+# pstack disables model invocation on all its skills; list only the ones the playbooks name.
+architect
+arena
+swarm
+interrogate
+no-comments
+unslop
+technical-writing
+figure-it-out
+benchmark-checklist
+show-me-your-work
+principle-sequence-verifiable-units
+principle-guard-the-context-window

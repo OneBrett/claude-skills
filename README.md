@@ -33,6 +33,7 @@ It backs up any file it would replace. Edits in the repo take effect in the next
 - `skills/idea-brett`, `skills/split-brett`: the two skills pstack does not have.
 - `skills/status-check-brett`: a short status report on the current branch and PR.
 - `rules/brett-workflow.md`: overrides for poteto-mode (never merge, UI gate, when to ask).
+- `pstack-model-skills.txt`: the pstack skills that agents may invoke. `install.sh` wraps each as `pstack-<name>`; rerun it after a pstack update.
 - `rules/pstack-models.md`: pstack model roles for Claude Code. Rerun `/pstack:setup-pstack` to change.
 - `references/pstack-poteto-research.md`: research on pstack and Poteto's workflow.
 
