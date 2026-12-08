@@ -48,6 +48,6 @@ Give Brett the path and a three-line summary. Stop. He writes the PRD.
 
 When Brett gives a PRD path (problems, implementation, possible design):
 
-1. Run pstack `principle-attack-the-premise` and `ce-doc-review` on it, against the brief.
+1. Run pstack `principle-attack-the-premise` and `interrogate` on it, against the brief.
 2. Report only real gaps: a claim the evidence does not support, a missing success number, scope that does not earn its place, or a design that conflicts with the code.
 3. Do not edit the PRD. When Brett accepts it, tell him to run `/split-brett <prd-path>`.

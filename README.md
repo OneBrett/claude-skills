@@ -21,6 +21,7 @@ It installs pstack and links `skills/` into `~/.claude/skills/` and `rules/` int
 ## Contents
 
 - `skills/idea-brett`, `skills/split-brett`: the two skills pstack does not have.
+- `skills/status-check-brett`: a short status report on the current branch and PR.
 - `rules/brett-workflow.md`: overrides for poteto-mode (never merge, UI gate, when to ask).
 - `rules/pstack-models.md`: pstack model roles for Claude Code. Rerun `/pstack:setup-pstack` to change.
 - `references/pstack-poteto-research.md`: research on pstack and Poteto's workflow.
